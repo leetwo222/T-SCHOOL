@@ -22,7 +22,8 @@ main{max-width:980px;margin:auto;padding-bottom:180px}
 .wc{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px}.wc>div{background:var(--cs);border-radius:12px;padding:8px 4px 10px 12px;display:grid;grid-template-columns:1fr auto}.wc [lang=th]{font-size:20px}.wc p{grid-column:1/-1;margin:0}
 .two{display:grid;gap:14px}@media(min-width:700px){.two{grid-template-columns:1fr 1fr}}
 .one{display:grid;grid-template-columns:64px 1fr;gap:12px}.cv{border-radius:12px;overflow:hidden;aspect-ratio:1;display:block;width:100%}.one [lang=th].L{font-size:19px;display:block}.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips>span{background:var(--cs);border-radius:8px;padding:2px 8px;font-size:13px}.chips .s{outline:1.5px solid var(--star)}.gx{border-top:1px dashed var(--line);margin-top:10px;padding-top:8px;font-size:13px}
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gal button{display:block;text-align:left;padding:8px;border-radius:16px;box-shadow:var(--sh)}.gal b{display:block;margin-top:7px}.gal .new{display:grid;place-content:center;justify-items:center;gap:8px;border:2px dashed var(--ct);color:var(--ct);min-height:190px;box-shadow:none;text-align:center}
+.gh{display:flex;gap:8px;margin-bottom:8px}.gh input{flex:1}.gh .pri{flex:none}
+.gal{display:grid}.gal>p{margin:10px 2px}.gc{display:flex;align-items:center;gap:4px;border-bottom:1px solid var(--line)}.gc:last-child{border:0}.gc>[data-a=piece]{flex:1;justify-content:flex-start;gap:12px;padding:8px 2px;border:0;border-radius:10px;background:none;text-align:left}.gc .cv{flex:none;width:96px;height:54px;aspect-ratio:auto;border-radius:8px;object-fit:cover}.gc .tn .cv{width:100%;height:100%;border-radius:0}.gc .tn img{transform:none}.gt{flex:1;display:grid;line-height:1.4}.gt>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gt b{font-size:15px}.gt .kt{font-size:13.5px}.gc .dx{flex:none;width:42px;padding:0;border:0;background:none;color:var(--mut)}@media(hover:hover){.gc>[data-a=piece]:hover{background:var(--cs)}}
 .seg{display:flex;gap:6px;overflow-x:auto;padding:2px}.seg button{flex:none;border-radius:20px;min-height:36px;font-size:13px}.seg [aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff;font-weight:700}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .li{display:flex;width:100%;text-align:left;justify-content:flex-start;gap:12px;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 2px;background:none}.li:last-child{border:0}.li .n{width:30px;height:30px;border-radius:50%;background:var(--cs);color:var(--ct);display:grid;place-items:center;font-size:13px;font-weight:700;flex:none}.li .n.d{background:var(--c);color:#fff}.li .x{flex:1}
@@ -113,7 +114,6 @@ main{max-width:980px;margin:auto;padding-bottom:180px}
 .lr{grid-template-columns:48px 1fr 44px}.lp{display:grid;justify-items:center;align-self:start}.ts{border:0;background:var(--cs);color:var(--ct);border-radius:9px;min-height:32px;min-width:44px;padding:2px 5px;font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}.ln.now .ts{background:var(--c);color:#fff}
 
 /* 삭제, 쪽 넘기기, 빈칸 퀴즈 */
-.gc{position:relative;display:grid}.gal .dx{position:absolute;right:14px;top:14px;display:grid;place-content:center;width:38px;min-height:38px;padding:0;border-radius:12px;color:var(--mut)}
 .crop.ask{width:min(420px,calc(100vw - 24px))}.ask .cb{justify-content:flex-end}.del{background:#b3261e;border-color:#b3261e;color:#fff;font-weight:700}
 .pgs{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;margin-top:14px}.pgs select{width:auto;text-align:center}.pgs button:disabled{opacity:.4}#wl,#gl{scroll-margin-top:12px}
 .qh{margin:0}.qb{background:var(--cs);border-radius:18px;padding:20px 16px;text-align:center;display:grid;gap:4px}.qb [lang=th]{font-size:27px;line-height:1.7;margin:0;overflow-wrap:anywhere}.bl{display:inline-block;min-width:72px;border-bottom:3px solid var(--ct);margin:0 3px;line-height:1.35}.bl.in{min-width:0;color:var(--ct);font-weight:700}
@@ -152,3 +152,7 @@ html.prn #paper{display:block;color:#221a30;font-size:10pt;line-height:1.45;-web
 @media(max-width:899px),(max-height:599px){.yo:not(.bv) #yc{position:fixed;z-index:8;left:17px;bottom:calc(73px + env(safe-area-inset-bottom,0px));width:200px}.yo:not(.bv) #dock{min-height:218px}.yo:not(.bv) .pw{grid-column:2}}
 @media(min-width:900px) and (max-height:599px){.yo:not(.bv) #yc{left:101px;bottom:17px}}
 @media(min-width:900px) and (min-height:600px){.yo:not(.bv) #yc{z-index:8}}
+
+/* 영상 아래 한 줄 옆의 바로가기 */
+.vin #nl.has{grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:8px}#nl.has>div{grid-column:1}#nl>[data-a=jump]{grid-column:2;grid-row:1/span 2;min-height:40px;padding:4px 12px 4px 8px;border-radius:20px;font-size:13px;font-weight:700;white-space:nowrap}
+@media(max-width:899px){#nl>[data-a=jump]{flex-direction:column;gap:0;padding:4px 10px;border-radius:14px;font-size:12px}}
