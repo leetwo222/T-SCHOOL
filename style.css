@@ -182,3 +182,4 @@ nav button{padding-inline:0}
 .gl-q{justify-items:center}.gl-q [lang=th]{font-size:72px!important;line-height:1.5!important}.gl-4 button{font-size:19px}.gl-4 [lang=th]{font-size:32px;line-height:1.6}
 @media(min-width:1000px){.gl-l{display:grid;grid-template-columns:1fr 340px;gap:20px;align-items:start}#gp{position:sticky;top:16px;padding-top:12px}.gl-g{grid-template-columns:repeat(9,1fr)}.gl-g.x{grid-template-columns:repeat(7,1fr)}.gl-g.n{grid-template-columns:repeat(10,1fr)}}
 #gd .pad [lang=th],#gp .pad [lang=th]{font-size:84px}#gd .one1 [lang=th],#gp .one1 [lang=th]{font-size:150px}
+.gal .pgs{margin-top:12px}.gc:has(+.pgs){border:0}
